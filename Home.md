@@ -1,6 +1,5 @@
-https://mapzen.com/common/styleguide/images/mapzen-logo-icon@2x.png
 
-My GitHub Pages site
+Welcome to the Mapzen Website!
 
 This page was created from the tutorial in the mapzen/write-the-docs-tutorial repository.
 General workflow for making a website with GitHub Pages
